@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.verify/
+/build/
+/dist/
+/output/
+/skins_generator.log
